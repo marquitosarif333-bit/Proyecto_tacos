@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacto De Pedido Taquitos Al Pastor</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: burlywood;
+      margin: 0;
+      padding: 0;
+    }
+
+
+    nav a {
+      color:  black;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 30px auto;
+      background-color: rgba(0, 0, 0, 0.3);
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .container:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    fieldset {
+      margin-bottom: 20px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      padding: 15px;
+    }
+
+    legend {
+      font-weight: bold;
+      color: brown;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      color: #444;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    button {
+      width: 100%;
+      background-color:#cfa34a;
+      color: white;
+      border: none;
+      padding: 12px;
+      margin-top: 10px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: rgb(134, 134, 8);
+    }
+
+    
+
+    .voucher {
+      background: wheat;
+      max-width: 500px;
+      margin: 30px auto;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .voucher h2 {
+      text-align: center;
+      color:brown;
+    }
+
+    .voucher img {
+      display: block;
+      margin: 0 auto 10px;
+      max-height: 80px;
+      animation: bounce 1s ease;
+    }
+
+    @keyframes bounce {
+      0% { transform: translateY(-20px); opacity: 0; }
+      50% { transform: translateY(10px); opacity: 1; }
+      100% { transform: translateY(0); }
+    }
+
+    .voucher table {
+      width: 100%;
+      margin-top: 15px;
+      border-collapse: collapse;
+    }
+
+    .voucher table td {
+      padding: 8px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .total {
+      font-weight: bold;
+      color: brown;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 0.9em;
+      color:black;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      color: black;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="piña">
+    <h1>Taqueria Arif SA. DE CV.</h1>
+    <img src="img/Taqueria Arif.png" class="imagen">
+    <br>
+    <nav>
+      <center>
+      <a href="taquitos.html">Nosotros</a>
+      <a href="producto.html">Menu</a>
+      <a href="contacto.html">Contacto</a>
+      </center>
+    </nav>
+  </div>
+
+  <section style="text-align:center;">
+    <h2>¡Muestra de nuestro producto!</h2>
+    <img src="img/tango.jpg" class="imagen1" alt="Muestra de Tacos Al Pastor" width="300">
+  </section>
+
+  
+
+  <div class="container">
+    <h3 style="text-align:center;">"Te aseguro que nuestro sazón no lo encontrarás en ningún otro lado."</h3>
+
+    <form id="formulario">
+      <fieldset>
+        <legend>Datos del Cliente</legend>
+
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" required>
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" required>
+
+        <label for="telefono">Número de teléfono:</label>
+        <input type="tel" id="telefono" required>
+
+        <label for="producto">Producto:</label>
+        <select id="producto" required>
+          <option value="">-- Selecciona --</option>
+          <option value="Alambre Hawaiano">Alambre Hawaiano</option>
+          <option value="Orden Tacos Al Pastor Con queso">Orden Tacos Al Pastor Con queso</option>
+          <option value="Orden Tacos Al Pastor Sin queso">Orden Tacos Al Pastor Sin queso</option>
+          <option value="Orden De Bistec Con queso">Orden De Bistec Con queso</option>
+          <option value="Orden De Bistec Sin queso">Orden De Bistec Sin queso</option>
+        </select>
+
+        <center>
+          <label for="cantidad">Cantidad:</label>
+          <input type="number" id="cantidad" min="1" value="1" required style="width:150px;">
+        </center>
+      </fieldset>
+
+      <fieldset>
+        <legend>Método de Pago</legend>
+
+        <label><input type="radio" name="metodo_pago" value="Efectivo" required> Pago en efectivo</label>
+        <label><input type="radio" name="metodo_pago" value="Tarjeta"> Tarjeta de Crédito/Débito</label>
+        <label><input type="radio" name="metodo_pago" value="Transferencia"> Transferencia bancaria</label>
+        <label><input type="radio" name="metodo_pago" value="Plataforma Digital"> Plataformas digitales</label>
+        <label><input type="radio" name="metodo_pago" value="Contra Entrega"> Pago contra entrega</label>
+      </fieldset>
+
+      <button type="submit">Enviar Pedido</button>
+    </form>
+  </div>
+
+  
+
+  <div id="voucher" style="display:none;">
+    <div class="voucher">
+      <img src="img/Taqueria Arif.png" alt="Logo Taqueria Arif">
+      <h2>Compra Exitosa</h2>
+      <p style="text-align:center;">Gracias por tu compra. A continuación, tu comprobante:</p>
+
+      <table>
+        <tr><td><strong>Cliente:</strong></td><td id="v-cliente"></td></tr>
+        <tr><td><strong>Correo:</strong></td><td id="v-correo"></td></tr>
+        <tr><td><strong>Producto:</strong></td><td id="v-producto"></td></tr>
+        <tr><td><strong>Cantidad:</strong></td><td id="v-cantidad"></td></tr>
+        <tr><td><strong>Método de Pago:</strong></td><td id="v-metodo"></td></tr>
+        <tr><td><strong>Fecha:</strong></td><td id="v-fecha"></td></tr>
+        <tr><td class="total">Total:</td><td class="total" id="v-total"></td></tr>
+      </table>
+
+      <div class="footer">&copy; 2025 Tacos al Pastor hechos con amor | Cuernavaca Morelos.</div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Tacos al Pastor hechos con amor | Cuernavaca Morelos.
+  </footer>
+
+  <script>
+    const precioUnitario = 130.00;
+
+    document.getElementById('formulario').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      this.style.display = 'none';
+
+      const nombre = document.getElementById('nombre').value;
+      const correo = document.getElementById('correo').value;
+      const producto = document.getElementById('producto').value;
+      const cantidad = parseInt(document.getElementById('cantidad').value);
+      const metodo = document.querySelector('input[name="metodo_pago"]:checked').value;
+
+      const fecha = new Date();
+      const total = (cantidad * precioUnitario).toFixed(2);
+
+      document.getElementById('v-cliente').textContent = nombre;
+      document.getElementById('v-correo').textContent = correo;
+      document.getElementById('v-producto').textContent = producto;
+      document.getElementById('v-cantidad').textContent = cantidad;
+      document.getElementById('v-metodo').textContent = metodo;
+      document.getElementById('v-fecha').textContent =
+        fecha.toLocaleDateString("es-MX") + " " + fecha.toLocaleTimeString("es-MX");
+      document.getElementById('v-total').textContent = `$${total} MXN`;
+
+      document.getElementById('voucher').style.display = 'block';
+    });
+  </script>
+
+</body>
+</html>
